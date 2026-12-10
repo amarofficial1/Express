@@ -31,7 +31,7 @@ user.post("/",async (req,res)=>{
                 res.status(400).json({msg:"Invalid Password"})
             }
         }
-        if(adn)
+        else if(adn)
         {
             
             let valid=await bcrypt.compare(Password,adn.newpass)
